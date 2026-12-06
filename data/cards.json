@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated": "2026-11-25T14:24:48.887387+00:00",
+  "generated": "2026-12-06T13:31:32.690071+00:00",
   "source": "HolodoriDB/holodori-db-jpn-diff",
   "source_commit": "main",
   "level_tables": {
@@ -27202,6 +27202,537 @@
           "special_skill": {
             "duration": 13,
             "score_support": 65
+          }
+        }
+      ],
+      "variant": "水着"
+    },
+    {
+      "id": "yukihana_lamy_swim_5_2",
+      "holodori_id": "card-00030-5-uniq-0125-00",
+      "character": "雪花ラミィ",
+      "card_name": "ほろ酔い娘とドキドキパーティー",
+      "rarity": 5,
+      "type": "happy",
+      "group": "5期生",
+      "card_level_group_id": "grp-card-level-rarity_5-04",
+      "permil": {
+        "performance": 420,
+        "technique": 302,
+        "sense": 278
+      },
+      "potential_data": [
+        {
+          "potential": 0,
+          "param_bonus_permil": 0,
+          "ref_stats_lv80": {
+            "performance": 9917,
+            "technique": 7131,
+            "sense": 6564
+          },
+          "center_skill": {
+            "interval": 32,
+            "probability": "high",
+            "activation_probability_permil": 550,
+            "duration": 11,
+            "score_up": 50,
+            "condition": "group_5期生_2",
+            "conditional_score_up": 105
+          },
+          "support_skill": {
+            "effect_type": "self_all_param_conditional",
+            "value": 26,
+            "condition": {
+              "type": "leader_character",
+              "character_ids": []
+            },
+            "target": "self"
+          },
+          "costume_skill": {
+            "condition": {
+              "type": "type_count",
+              "type_name": "happy",
+              "min_count": 4
+            },
+            "effects": [
+              {
+                "target": "all",
+                "stat": "score_support",
+                "value": 45
+              },
+              {
+                "target": "all",
+                "stat": "all",
+                "value": 50
+              }
+            ]
+          },
+          "special_skill": {
+            "duration": 11,
+            "score_support": 110,
+            "skill_rate_up": 35
+          }
+        },
+        {
+          "potential": 1,
+          "param_bonus_permil": 0,
+          "ref_stats_lv80": {
+            "performance": 9917,
+            "technique": 7131,
+            "sense": 6564
+          },
+          "center_skill": {
+            "interval": 32,
+            "probability": "high",
+            "activation_probability_permil": 550,
+            "duration": 11,
+            "score_up": 65,
+            "condition": "group_5期生_2",
+            "conditional_score_up": 125
+          },
+          "support_skill": {
+            "effect_type": "self_all_param_conditional",
+            "value": 26,
+            "condition": {
+              "type": "leader_character",
+              "character_ids": []
+            },
+            "target": "self"
+          },
+          "costume_skill": {
+            "condition": {
+              "type": "type_count",
+              "type_name": "happy",
+              "min_count": 4
+            },
+            "effects": [
+              {
+                "target": "all",
+                "stat": "score_support",
+                "value": 45
+              },
+              {
+                "target": "all",
+                "stat": "all",
+                "value": 50
+              }
+            ]
+          },
+          "special_skill": {
+            "duration": 11,
+            "score_support": 110,
+            "skill_rate_up": 35
+          }
+        },
+        {
+          "potential": 2,
+          "param_bonus_permil": 100,
+          "ref_stats_lv80": {
+            "performance": 10909,
+            "technique": 7844,
+            "sense": 7221
+          },
+          "center_skill": {
+            "interval": 32,
+            "probability": "high",
+            "activation_probability_permil": 550,
+            "duration": 11,
+            "score_up": 65,
+            "condition": "group_5期生_2",
+            "conditional_score_up": 125
+          },
+          "support_skill": {
+            "effect_type": "self_all_param_conditional",
+            "value": 26,
+            "condition": {
+              "type": "leader_character",
+              "character_ids": []
+            },
+            "target": "self"
+          },
+          "costume_skill": {
+            "condition": {
+              "type": "type_count",
+              "type_name": "happy",
+              "min_count": 4
+            },
+            "effects": [
+              {
+                "target": "all",
+                "stat": "score_support",
+                "value": 45
+              },
+              {
+                "target": "all",
+                "stat": "all",
+                "value": 50
+              }
+            ]
+          },
+          "special_skill": {
+            "duration": 11,
+            "score_support": 110,
+            "skill_rate_up": 35
+          }
+        },
+        {
+          "potential": 3,
+          "param_bonus_permil": 100,
+          "ref_stats_lv80": {
+            "performance": 10909,
+            "technique": 7844,
+            "sense": 7221
+          },
+          "center_skill": {
+            "interval": 32,
+            "probability": "high",
+            "activation_probability_permil": 550,
+            "duration": 11,
+            "score_up": 65,
+            "condition": "group_5期生_2",
+            "conditional_score_up": 125
+          },
+          "support_skill": {
+            "effect_type": "self_all_param_conditional",
+            "value": 26,
+            "condition": {
+              "type": "leader_character",
+              "character_ids": []
+            },
+            "target": "self"
+          },
+          "costume_skill": {
+            "condition": {
+              "type": "type_count",
+              "type_name": "happy",
+              "min_count": 4
+            },
+            "effects": [
+              {
+                "target": "all",
+                "stat": "score_support",
+                "value": 45
+              },
+              {
+                "target": "all",
+                "stat": "all",
+                "value": 50
+              }
+            ]
+          },
+          "special_skill": {
+            "duration": 11,
+            "score_support": 130,
+            "skill_rate_up": 45
+          }
+        },
+        {
+          "potential": 4,
+          "param_bonus_permil": 100,
+          "ref_stats_lv80": {
+            "performance": 10909,
+            "technique": 7844,
+            "sense": 7221
+          },
+          "center_skill": {
+            "interval": 32,
+            "probability": "high",
+            "activation_probability_permil": 550,
+            "duration": 11,
+            "score_up": 65,
+            "condition": "group_5期生_2",
+            "conditional_score_up": 125
+          },
+          "support_skill": {
+            "effect_type": "self_all_param_conditional",
+            "value": 35,
+            "condition": {
+              "type": "leader_character",
+              "character_ids": []
+            },
+            "target": "self"
+          },
+          "costume_skill": {
+            "condition": {
+              "type": "type_count",
+              "type_name": "happy",
+              "min_count": 4
+            },
+            "effects": [
+              {
+                "target": "all",
+                "stat": "score_support",
+                "value": 45
+              },
+              {
+                "target": "all",
+                "stat": "all",
+                "value": 50
+              }
+            ]
+          },
+          "special_skill": {
+            "duration": 11,
+            "score_support": 130,
+            "skill_rate_up": 45
+          }
+        }
+      ],
+      "variant": "水着"
+    },
+    {
+      "id": "hakui_koyori_swim_5_2",
+      "holodori_id": "card-00037-5-uniq-0124-00",
+      "character": "博衣こより",
+      "card_name": "策士な博士とメロメロパーティー",
+      "rarity": 5,
+      "type": "cute",
+      "group": "holoX",
+      "card_level_group_id": "grp-card-level-rarity_5-05",
+      "permil": {
+        "performance": 268,
+        "technique": 430,
+        "sense": 302
+      },
+      "potential_data": [
+        {
+          "potential": 0,
+          "param_bonus_permil": 0,
+          "ref_stats_lv80": {
+            "performance": 6315,
+            "technique": 10132,
+            "sense": 7116
+          },
+          "center_skill": {
+            "interval": 28,
+            "probability": "high",
+            "activation_probability_permil": 550,
+            "duration": 9,
+            "score_up": 95,
+            "condition": "group_holoX_2",
+            "conditional_score_up": null
+          },
+          "support_skill": {
+            "effect_type": "type_score_support",
+            "value": 19,
+            "condition": {
+              "type": "leader_character",
+              "character_ids": []
+            },
+            "target": {
+              "type_match": "",
+              "count": 0
+            }
+          },
+          "costume_skill": {
+            "condition": {
+              "type": "group_count",
+              "group": "holoX",
+              "min_count": 2
+            },
+            "effects": [
+              {
+                "target": "all",
+                "stat": "technique",
+                "value": 135
+              }
+            ]
+          },
+          "special_skill": {
+            "duration": 14,
+            "score_support": 95
+          }
+        },
+        {
+          "potential": 1,
+          "param_bonus_permil": 0,
+          "ref_stats_lv80": {
+            "performance": 6315,
+            "technique": 10132,
+            "sense": 7116
+          },
+          "center_skill": {
+            "interval": 28,
+            "probability": "high",
+            "activation_probability_permil": 550,
+            "duration": 9,
+            "score_up": 110,
+            "condition": "group_holoX_2",
+            "conditional_score_up": null
+          },
+          "support_skill": {
+            "effect_type": "type_score_support",
+            "value": 19,
+            "condition": {
+              "type": "leader_character",
+              "character_ids": []
+            },
+            "target": {
+              "type_match": "",
+              "count": 0
+            }
+          },
+          "costume_skill": {
+            "condition": {
+              "type": "group_count",
+              "group": "holoX",
+              "min_count": 2
+            },
+            "effects": [
+              {
+                "target": "all",
+                "stat": "technique",
+                "value": 135
+              }
+            ]
+          },
+          "special_skill": {
+            "duration": 14,
+            "score_support": 95
+          }
+        },
+        {
+          "potential": 2,
+          "param_bonus_permil": 100,
+          "ref_stats_lv80": {
+            "performance": 6947,
+            "technique": 11145,
+            "sense": 7828
+          },
+          "center_skill": {
+            "interval": 28,
+            "probability": "high",
+            "activation_probability_permil": 550,
+            "duration": 9,
+            "score_up": 110,
+            "condition": "group_holoX_2",
+            "conditional_score_up": null
+          },
+          "support_skill": {
+            "effect_type": "type_score_support",
+            "value": 19,
+            "condition": {
+              "type": "leader_character",
+              "character_ids": []
+            },
+            "target": {
+              "type_match": "",
+              "count": 0
+            }
+          },
+          "costume_skill": {
+            "condition": {
+              "type": "group_count",
+              "group": "holoX",
+              "min_count": 2
+            },
+            "effects": [
+              {
+                "target": "all",
+                "stat": "technique",
+                "value": 135
+              }
+            ]
+          },
+          "special_skill": {
+            "duration": 14,
+            "score_support": 95
+          }
+        },
+        {
+          "potential": 3,
+          "param_bonus_permil": 100,
+          "ref_stats_lv80": {
+            "performance": 6947,
+            "technique": 11145,
+            "sense": 7828
+          },
+          "center_skill": {
+            "interval": 28,
+            "probability": "high",
+            "activation_probability_permil": 550,
+            "duration": 9,
+            "score_up": 110,
+            "condition": "group_holoX_2",
+            "conditional_score_up": null
+          },
+          "support_skill": {
+            "effect_type": "type_score_support",
+            "value": 19,
+            "condition": {
+              "type": "leader_character",
+              "character_ids": []
+            },
+            "target": {
+              "type_match": "",
+              "count": 0
+            }
+          },
+          "costume_skill": {
+            "condition": {
+              "type": "group_count",
+              "group": "holoX",
+              "min_count": 2
+            },
+            "effects": [
+              {
+                "target": "all",
+                "stat": "technique",
+                "value": 135
+              }
+            ]
+          },
+          "special_skill": {
+            "duration": 14,
+            "score_support": 115
+          }
+        },
+        {
+          "potential": 4,
+          "param_bonus_permil": 100,
+          "ref_stats_lv80": {
+            "performance": 6947,
+            "technique": 11145,
+            "sense": 7828
+          },
+          "center_skill": {
+            "interval": 28,
+            "probability": "high",
+            "activation_probability_permil": 550,
+            "duration": 9,
+            "score_up": 110,
+            "condition": "group_holoX_2",
+            "conditional_score_up": null
+          },
+          "support_skill": {
+            "effect_type": "type_score_support",
+            "value": 25,
+            "condition": {
+              "type": "leader_character",
+              "character_ids": []
+            },
+            "target": {
+              "type_match": "",
+              "count": 0
+            }
+          },
+          "costume_skill": {
+            "condition": {
+              "type": "group_count",
+              "group": "holoX",
+              "min_count": 2
+            },
+            "effects": [
+              {
+                "target": "all",
+                "stat": "technique",
+                "value": 135
+              }
+            ]
+          },
+          "special_skill": {
+            "duration": 14,
+            "score_support": 115
           }
         }
       ],

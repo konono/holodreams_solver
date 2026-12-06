@@ -217,6 +217,12 @@
       "score_coefficient_permil": 5
     },
     {
+      "id": "m0726",
+      "name": "HEADSHOT",
+      "playing_seconds": 112,
+      "score_coefficient_permil": 5
+    },
+    {
       "id": "m0330",
       "name": "HELP!!",
       "playing_seconds": 131,
@@ -256,6 +262,12 @@
       "id": "m0405",
       "name": "Holiday Dream",
       "playing_seconds": 135,
+      "score_coefficient_permil": 5
+    },
+    {
+      "id": "m0412",
+      "name": "Holy Hurry Merry Go Round!!",
+      "playing_seconds": 106,
       "score_coefficient_permil": 5
     },
     {
@@ -406,6 +418,12 @@
       "id": "m0148",
       "name": "ORANGE PARADE feat.戌神ころね",
       "playing_seconds": 123,
+      "score_coefficient_permil": 5
+    },
+    {
+      "id": "m0410",
+      "name": "Oh! Asmara",
+      "playing_seconds": 133,
       "score_coefficient_permil": 5
     },
     {
@@ -731,6 +749,12 @@
       "name": "お嫁♡HOLIC",
       "playing_seconds": 145,
       "score_coefficient_permil": 10
+    },
+    {
+      "id": "m0411",
+      "name": "かわ世",
+      "playing_seconds": 144,
+      "score_coefficient_permil": 5
     },
     {
       "id": "m0548",
@@ -1153,6 +1177,12 @@
       "score_coefficient_permil": 7
     },
     {
+      "id": "m0530",
+      "name": "乙女よ求めよQ.E.D. (2025 ver.)",
+      "playing_seconds": 143,
+      "score_coefficient_permil": 5
+    },
+    {
       "id": "m0069",
       "name": "今日も大天才っ！",
       "playing_seconds": 112,
@@ -1373,6 +1403,12 @@
       "name": "気分上々↑↑",
       "playing_seconds": 138,
       "score_coefficient_permil": 8
+    },
+    {
+      "id": "m0526",
+      "name": "無敵☆本気だサバイバー！",
+      "playing_seconds": 134,
+      "score_coefficient_permil": 5
     },
     {
       "id": "m0413",
