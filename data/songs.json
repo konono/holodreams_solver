@@ -55,6 +55,18 @@
       "score_coefficient_permil": 4
     },
     {
+      "id": "m0417",
+      "name": "Bloom Again",
+      "playing_seconds": 133,
+      "score_coefficient_permil": 5
+    },
+    {
+      "id": "m0415",
+      "name": "Bloomin'",
+      "playing_seconds": 102,
+      "score_coefficient_permil": 5
+    },
+    {
       "id": "m0192",
       "name": "Born to be \"BAU\"DOL☆★",
       "playing_seconds": 152,
@@ -395,6 +407,12 @@
       "name": "Myth or Treat",
       "playing_seconds": 124,
       "score_coefficient_permil": 6
+    },
+    {
+      "id": "m0418",
+      "name": "NEVERLAND",
+      "playing_seconds": 118,
+      "score_coefficient_permil": 5
     },
     {
       "id": "m0378",
@@ -916,6 +934,12 @@
       "id": "m0053",
       "name": "アンリアルヴェイル",
       "playing_seconds": 123,
+      "score_coefficient_permil": 5
+    },
+    {
+      "id": "m0416",
+      "name": "ウィンターマジック",
+      "playing_seconds": 143,
       "score_coefficient_permil": 5
     },
     {
