@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated": "2026-12-06T13:31:32.690071+00:00",
+  "generated": "2026-12-16T00:24:20.208347+00:00",
   "source": "HolodoriDB/holodori-db-jpn-diff",
   "source_commit": "main",
   "level_tables": {
@@ -27733,6 +27733,1098 @@
           "special_skill": {
             "duration": 14,
             "score_support": 115
+          }
+        }
+      ],
+      "variant": "水着"
+    },
+    {
+      "id": "oozora_subaru_swim_5_2",
+      "holodori_id": "card-00012-5-uniq-0126-00",
+      "character": "大空スバル",
+      "card_name": "回れ☆Ducky Merry-Go-Round",
+      "rarity": 5,
+      "type": "happy",
+      "group": "2期生",
+      "card_level_group_id": "grp-card-level-rarity_5-05",
+      "permil": {
+        "performance": 302,
+        "technique": 430,
+        "sense": 268
+      },
+      "potential_data": [
+        {
+          "potential": 0,
+          "param_bonus_permil": 0,
+          "ref_stats_lv80": {
+            "performance": 7116,
+            "technique": 10132,
+            "sense": 6315
+          },
+          "center_skill": {
+            "interval": 31,
+            "probability": "high",
+            "activation_probability_permil": 550,
+            "duration": 10,
+            "score_up": 110,
+            "condition": null,
+            "conditional_score_up": null
+          },
+          "support_skill": {
+            "effect_type": "type_score_support",
+            "value": 18,
+            "condition": {
+              "type": "type_count",
+              "type_name": "happy",
+              "min_count": 3
+            },
+            "target": {
+              "type_match": "",
+              "count": 0
+            }
+          },
+          "costume_skill": {
+            "condition": {
+              "type": "type_count",
+              "type_name": "happy",
+              "min_count": 3
+            },
+            "effects": [
+              {
+                "target": "all",
+                "stat": "technique",
+                "value": 135
+              }
+            ]
+          },
+          "special_skill": {
+            "duration": 11,
+            "score_support": 110,
+            "skill_rate_up": 35
+          }
+        },
+        {
+          "potential": 1,
+          "param_bonus_permil": 0,
+          "ref_stats_lv80": {
+            "performance": 7116,
+            "technique": 10132,
+            "sense": 6315
+          },
+          "center_skill": {
+            "interval": 31,
+            "probability": "high",
+            "activation_probability_permil": 550,
+            "duration": 10,
+            "score_up": 130,
+            "condition": null,
+            "conditional_score_up": null
+          },
+          "support_skill": {
+            "effect_type": "type_score_support",
+            "value": 18,
+            "condition": {
+              "type": "type_count",
+              "type_name": "happy",
+              "min_count": 3
+            },
+            "target": {
+              "type_match": "",
+              "count": 0
+            }
+          },
+          "costume_skill": {
+            "condition": {
+              "type": "type_count",
+              "type_name": "happy",
+              "min_count": 3
+            },
+            "effects": [
+              {
+                "target": "all",
+                "stat": "technique",
+                "value": 135
+              }
+            ]
+          },
+          "special_skill": {
+            "duration": 11,
+            "score_support": 110,
+            "skill_rate_up": 35
+          }
+        },
+        {
+          "potential": 2,
+          "param_bonus_permil": 100,
+          "ref_stats_lv80": {
+            "performance": 7828,
+            "technique": 11145,
+            "sense": 6947
+          },
+          "center_skill": {
+            "interval": 31,
+            "probability": "high",
+            "activation_probability_permil": 550,
+            "duration": 10,
+            "score_up": 130,
+            "condition": null,
+            "conditional_score_up": null
+          },
+          "support_skill": {
+            "effect_type": "type_score_support",
+            "value": 18,
+            "condition": {
+              "type": "type_count",
+              "type_name": "happy",
+              "min_count": 3
+            },
+            "target": {
+              "type_match": "",
+              "count": 0
+            }
+          },
+          "costume_skill": {
+            "condition": {
+              "type": "type_count",
+              "type_name": "happy",
+              "min_count": 3
+            },
+            "effects": [
+              {
+                "target": "all",
+                "stat": "technique",
+                "value": 135
+              }
+            ]
+          },
+          "special_skill": {
+            "duration": 11,
+            "score_support": 110,
+            "skill_rate_up": 35
+          }
+        },
+        {
+          "potential": 3,
+          "param_bonus_permil": 100,
+          "ref_stats_lv80": {
+            "performance": 7828,
+            "technique": 11145,
+            "sense": 6947
+          },
+          "center_skill": {
+            "interval": 31,
+            "probability": "high",
+            "activation_probability_permil": 550,
+            "duration": 10,
+            "score_up": 130,
+            "condition": null,
+            "conditional_score_up": null
+          },
+          "support_skill": {
+            "effect_type": "type_score_support",
+            "value": 18,
+            "condition": {
+              "type": "type_count",
+              "type_name": "happy",
+              "min_count": 3
+            },
+            "target": {
+              "type_match": "",
+              "count": 0
+            }
+          },
+          "costume_skill": {
+            "condition": {
+              "type": "type_count",
+              "type_name": "happy",
+              "min_count": 3
+            },
+            "effects": [
+              {
+                "target": "all",
+                "stat": "technique",
+                "value": 135
+              }
+            ]
+          },
+          "special_skill": {
+            "duration": 11,
+            "score_support": 130,
+            "skill_rate_up": 45
+          }
+        },
+        {
+          "potential": 4,
+          "param_bonus_permil": 100,
+          "ref_stats_lv80": {
+            "performance": 7828,
+            "technique": 11145,
+            "sense": 6947
+          },
+          "center_skill": {
+            "interval": 31,
+            "probability": "high",
+            "activation_probability_permil": 550,
+            "duration": 10,
+            "score_up": 130,
+            "condition": null,
+            "conditional_score_up": null
+          },
+          "support_skill": {
+            "effect_type": "type_score_support",
+            "value": 24,
+            "condition": {
+              "type": "type_count",
+              "type_name": "happy",
+              "min_count": 3
+            },
+            "target": {
+              "type_match": "",
+              "count": 0
+            }
+          },
+          "costume_skill": {
+            "condition": {
+              "type": "type_count",
+              "type_name": "happy",
+              "min_count": 3
+            },
+            "effects": [
+              {
+                "target": "all",
+                "stat": "technique",
+                "value": 135
+              }
+            ]
+          },
+          "special_skill": {
+            "duration": 11,
+            "score_support": 130,
+            "skill_rate_up": 45
+          }
+        }
+      ],
+      "variant": "水着"
+    },
+    {
+      "id": "omaru_polka_swim_5_2",
+      "holodori_id": "card-00034-5-uniq-0127-00",
+      "character": "尾丸ポルカ",
+      "card_name": "きらめく星を背に受けて",
+      "rarity": 5,
+      "type": "cute",
+      "group": "5期生",
+      "card_level_group_id": "grp-card-level-rarity_5-05",
+      "permil": {
+        "performance": 430,
+        "technique": 268,
+        "sense": 302
+      },
+      "potential_data": [
+        {
+          "potential": 0,
+          "param_bonus_permil": 0,
+          "ref_stats_lv80": {
+            "performance": 10132,
+            "technique": 6315,
+            "sense": 7116
+          },
+          "center_skill": {
+            "interval": 17,
+            "probability": "medium",
+            "activation_probability_permil": 460,
+            "duration": 6,
+            "score_up": 90,
+            "condition": "group_5期生_2",
+            "conditional_score_up": null
+          },
+          "support_skill": {
+            "effect_type": "group_stat_conditional",
+            "value": 38,
+            "stat": "performance",
+            "condition": {
+              "type": "leader_character",
+              "character_ids": []
+            },
+            "target": {
+              "group": "5期生",
+              "count": 2
+            }
+          },
+          "costume_skill": {
+            "condition": {
+              "type": "group_count",
+              "group": "5期生",
+              "min_count": 2
+            },
+            "effects": [
+              {
+                "target": "all",
+                "stat": "performance",
+                "value": 135
+              }
+            ]
+          },
+          "special_skill": {
+            "duration": 14,
+            "score_support": 95
+          }
+        },
+        {
+          "potential": 1,
+          "param_bonus_permil": 0,
+          "ref_stats_lv80": {
+            "performance": 10132,
+            "technique": 6315,
+            "sense": 7116
+          },
+          "center_skill": {
+            "interval": 17,
+            "probability": "medium",
+            "activation_probability_permil": 460,
+            "duration": 6,
+            "score_up": 105,
+            "condition": "group_5期生_2",
+            "conditional_score_up": null
+          },
+          "support_skill": {
+            "effect_type": "group_stat_conditional",
+            "value": 38,
+            "stat": "performance",
+            "condition": {
+              "type": "leader_character",
+              "character_ids": []
+            },
+            "target": {
+              "group": "5期生",
+              "count": 2
+            }
+          },
+          "costume_skill": {
+            "condition": {
+              "type": "group_count",
+              "group": "5期生",
+              "min_count": 2
+            },
+            "effects": [
+              {
+                "target": "all",
+                "stat": "performance",
+                "value": 135
+              }
+            ]
+          },
+          "special_skill": {
+            "duration": 14,
+            "score_support": 95
+          }
+        },
+        {
+          "potential": 2,
+          "param_bonus_permil": 100,
+          "ref_stats_lv80": {
+            "performance": 11145,
+            "technique": 6947,
+            "sense": 7828
+          },
+          "center_skill": {
+            "interval": 17,
+            "probability": "medium",
+            "activation_probability_permil": 460,
+            "duration": 6,
+            "score_up": 105,
+            "condition": "group_5期生_2",
+            "conditional_score_up": null
+          },
+          "support_skill": {
+            "effect_type": "group_stat_conditional",
+            "value": 38,
+            "stat": "performance",
+            "condition": {
+              "type": "leader_character",
+              "character_ids": []
+            },
+            "target": {
+              "group": "5期生",
+              "count": 2
+            }
+          },
+          "costume_skill": {
+            "condition": {
+              "type": "group_count",
+              "group": "5期生",
+              "min_count": 2
+            },
+            "effects": [
+              {
+                "target": "all",
+                "stat": "performance",
+                "value": 135
+              }
+            ]
+          },
+          "special_skill": {
+            "duration": 14,
+            "score_support": 95
+          }
+        },
+        {
+          "potential": 3,
+          "param_bonus_permil": 100,
+          "ref_stats_lv80": {
+            "performance": 11145,
+            "technique": 6947,
+            "sense": 7828
+          },
+          "center_skill": {
+            "interval": 17,
+            "probability": "medium",
+            "activation_probability_permil": 460,
+            "duration": 6,
+            "score_up": 105,
+            "condition": "group_5期生_2",
+            "conditional_score_up": null
+          },
+          "support_skill": {
+            "effect_type": "group_stat_conditional",
+            "value": 38,
+            "stat": "performance",
+            "condition": {
+              "type": "leader_character",
+              "character_ids": []
+            },
+            "target": {
+              "group": "5期生",
+              "count": 2
+            }
+          },
+          "costume_skill": {
+            "condition": {
+              "type": "group_count",
+              "group": "5期生",
+              "min_count": 2
+            },
+            "effects": [
+              {
+                "target": "all",
+                "stat": "performance",
+                "value": 135
+              }
+            ]
+          },
+          "special_skill": {
+            "duration": 14,
+            "score_support": 115
+          }
+        },
+        {
+          "potential": 4,
+          "param_bonus_permil": 100,
+          "ref_stats_lv80": {
+            "performance": 11145,
+            "technique": 6947,
+            "sense": 7828
+          },
+          "center_skill": {
+            "interval": 17,
+            "probability": "medium",
+            "activation_probability_permil": 460,
+            "duration": 6,
+            "score_up": 105,
+            "condition": "group_5期生_2",
+            "conditional_score_up": null
+          },
+          "support_skill": {
+            "effect_type": "group_stat_conditional",
+            "value": 50,
+            "stat": "performance",
+            "condition": {
+              "type": "leader_character",
+              "character_ids": []
+            },
+            "target": {
+              "group": "5期生",
+              "count": 2
+            }
+          },
+          "costume_skill": {
+            "condition": {
+              "type": "group_count",
+              "group": "5期生",
+              "min_count": 2
+            },
+            "effects": [
+              {
+                "target": "all",
+                "stat": "performance",
+                "value": 135
+              }
+            ]
+          },
+          "special_skill": {
+            "duration": 14,
+            "score_support": 115
+          }
+        }
+      ],
+      "variant": "水着"
+    },
+    {
+      "id": "hakos_baelz_swim_5_2",
+      "holodori_id": "card-04012-5-uniq-0129-00",
+      "character": "ハコス・ベールズ",
+      "card_name": "常夏のサニーセレブレーション",
+      "rarity": 5,
+      "type": "cute",
+      "group": "Promise",
+      "card_level_group_id": "grp-card-level-rarity_5-06",
+      "permil": {
+        "performance": 263,
+        "technique": 440,
+        "sense": 297
+      },
+      "potential_data": [
+        {
+          "potential": 0,
+          "param_bonus_permil": 0,
+          "ref_stats_lv80": {
+            "performance": 6184,
+            "technique": 10346,
+            "sense": 6984
+          },
+          "center_skill": {
+            "interval": 27,
+            "probability": "high",
+            "activation_probability_permil": 550,
+            "duration": 9,
+            "score_up": 50,
+            "condition": "combo_40",
+            "conditional_score_up": 105
+          },
+          "support_skill": {
+            "effect_type": "type_stat_conditional",
+            "value": 34,
+            "stat": "technique",
+            "condition": {
+              "type": "type_count",
+              "type_name": "cute",
+              "min_count": 3
+            },
+            "target": {
+              "type_match": "cute",
+              "count": 2
+            }
+          },
+          "costume_skill": {
+            "condition": {
+              "type": "type_count",
+              "type_name": "cute",
+              "min_count": 3
+            },
+            "effects": [
+              {
+                "target": "all",
+                "stat": "technique",
+                "value": 85
+              },
+              {
+                "target": "all",
+                "stat": "score_support",
+                "value": 25
+              }
+            ]
+          },
+          "special_skill": {
+            "duration": 12,
+            "score_support": 60
+          }
+        },
+        {
+          "potential": 1,
+          "param_bonus_permil": 0,
+          "ref_stats_lv80": {
+            "performance": 6184,
+            "technique": 10346,
+            "sense": 6984
+          },
+          "center_skill": {
+            "interval": 27,
+            "probability": "high",
+            "activation_probability_permil": 550,
+            "duration": 9,
+            "score_up": 60,
+            "condition": "combo_40",
+            "conditional_score_up": 125
+          },
+          "support_skill": {
+            "effect_type": "type_stat_conditional",
+            "value": 34,
+            "stat": "technique",
+            "condition": {
+              "type": "type_count",
+              "type_name": "cute",
+              "min_count": 3
+            },
+            "target": {
+              "type_match": "cute",
+              "count": 2
+            }
+          },
+          "costume_skill": {
+            "condition": {
+              "type": "type_count",
+              "type_name": "cute",
+              "min_count": 3
+            },
+            "effects": [
+              {
+                "target": "all",
+                "stat": "technique",
+                "value": 85
+              },
+              {
+                "target": "all",
+                "stat": "score_support",
+                "value": 25
+              }
+            ]
+          },
+          "special_skill": {
+            "duration": 12,
+            "score_support": 60
+          }
+        },
+        {
+          "potential": 2,
+          "param_bonus_permil": 100,
+          "ref_stats_lv80": {
+            "performance": 6803,
+            "technique": 11380,
+            "sense": 7682
+          },
+          "center_skill": {
+            "interval": 27,
+            "probability": "high",
+            "activation_probability_permil": 550,
+            "duration": 9,
+            "score_up": 60,
+            "condition": "combo_40",
+            "conditional_score_up": 125
+          },
+          "support_skill": {
+            "effect_type": "type_stat_conditional",
+            "value": 34,
+            "stat": "technique",
+            "condition": {
+              "type": "type_count",
+              "type_name": "cute",
+              "min_count": 3
+            },
+            "target": {
+              "type_match": "cute",
+              "count": 2
+            }
+          },
+          "costume_skill": {
+            "condition": {
+              "type": "type_count",
+              "type_name": "cute",
+              "min_count": 3
+            },
+            "effects": [
+              {
+                "target": "all",
+                "stat": "technique",
+                "value": 85
+              },
+              {
+                "target": "all",
+                "stat": "score_support",
+                "value": 25
+              }
+            ]
+          },
+          "special_skill": {
+            "duration": 12,
+            "score_support": 60
+          }
+        },
+        {
+          "potential": 3,
+          "param_bonus_permil": 100,
+          "ref_stats_lv80": {
+            "performance": 6803,
+            "technique": 11380,
+            "sense": 7682
+          },
+          "center_skill": {
+            "interval": 27,
+            "probability": "high",
+            "activation_probability_permil": 550,
+            "duration": 9,
+            "score_up": 60,
+            "condition": "combo_40",
+            "conditional_score_up": 125
+          },
+          "support_skill": {
+            "effect_type": "type_stat_conditional",
+            "value": 34,
+            "stat": "technique",
+            "condition": {
+              "type": "type_count",
+              "type_name": "cute",
+              "min_count": 3
+            },
+            "target": {
+              "type_match": "cute",
+              "count": 2
+            }
+          },
+          "costume_skill": {
+            "condition": {
+              "type": "type_count",
+              "type_name": "cute",
+              "min_count": 3
+            },
+            "effects": [
+              {
+                "target": "all",
+                "stat": "technique",
+                "value": 85
+              },
+              {
+                "target": "all",
+                "stat": "score_support",
+                "value": 25
+              }
+            ]
+          },
+          "special_skill": {
+            "duration": 12,
+            "score_support": 70
+          }
+        },
+        {
+          "potential": 4,
+          "param_bonus_permil": 100,
+          "ref_stats_lv80": {
+            "performance": 6803,
+            "technique": 11380,
+            "sense": 7682
+          },
+          "center_skill": {
+            "interval": 27,
+            "probability": "high",
+            "activation_probability_permil": 550,
+            "duration": 9,
+            "score_up": 60,
+            "condition": "combo_40",
+            "conditional_score_up": 125
+          },
+          "support_skill": {
+            "effect_type": "type_stat_conditional",
+            "value": 45,
+            "stat": "technique",
+            "condition": {
+              "type": "type_count",
+              "type_name": "cute",
+              "min_count": 3
+            },
+            "target": {
+              "type_match": "cute",
+              "count": 2
+            }
+          },
+          "costume_skill": {
+            "condition": {
+              "type": "type_count",
+              "type_name": "cute",
+              "min_count": 3
+            },
+            "effects": [
+              {
+                "target": "all",
+                "stat": "technique",
+                "value": 85
+              },
+              {
+                "target": "all",
+                "stat": "score_support",
+                "value": 25
+              }
+            ]
+          },
+          "special_skill": {
+            "duration": 12,
+            "score_support": 70
+          }
+        }
+      ],
+      "variant": "水着"
+    },
+    {
+      "id": "ichijou_ririka_swim_5_2",
+      "holodori_id": "card-06003-5-uniq-0128-00",
+      "character": "一条莉々華",
+      "card_name": "Dazzling Private Meeting",
+      "rarity": 5,
+      "type": "pure",
+      "group": "ReGLOSS",
+      "card_level_group_id": "grp-card-level-rarity_5-03",
+      "permil": {
+        "performance": 307,
+        "technique": 283,
+        "sense": 410
+      },
+      "potential_data": [
+        {
+          "potential": 0,
+          "param_bonus_permil": 0,
+          "ref_stats_lv80": {
+            "performance": 7264,
+            "technique": 6697,
+            "sense": 9702
+          },
+          "center_skill": {
+            "interval": 23,
+            "probability": "high",
+            "activation_probability_permil": 550,
+            "duration": 8,
+            "score_up": 100,
+            "condition": null,
+            "conditional_score_up": null
+          },
+          "support_skill": {
+            "effect_type": "unknown",
+            "raw_type": "LivePassiveSkillEffectType_LIVE_PASSIVE_SKILL_EFFECT_TYPE_LIVE_ACTIVE_SKILL_ACTIVATION_PROBABILITY_UP_PERMIL_UP",
+            "value": 14,
+            "condition": {
+              "type": "type_count",
+              "type_name": "pure",
+              "min_count": 3
+            },
+            "target": {
+              "type_match": "pure",
+              "count": 2
+            }
+          },
+          "costume_skill": {
+            "condition": {
+              "type": "type_count",
+              "type_name": "pure",
+              "min_count": 2
+            },
+            "effects": [
+              {
+                "target": "all",
+                "stat": "score_support",
+                "value": 65
+              }
+            ]
+          },
+          "special_skill": {
+            "duration": 10,
+            "score_support": 70
+          }
+        },
+        {
+          "potential": 1,
+          "param_bonus_permil": 0,
+          "ref_stats_lv80": {
+            "performance": 7264,
+            "technique": 6697,
+            "sense": 9702
+          },
+          "center_skill": {
+            "interval": 23,
+            "probability": "high",
+            "activation_probability_permil": 550,
+            "duration": 8,
+            "score_up": 120,
+            "condition": null,
+            "conditional_score_up": null
+          },
+          "support_skill": {
+            "effect_type": "unknown",
+            "raw_type": "LivePassiveSkillEffectType_LIVE_PASSIVE_SKILL_EFFECT_TYPE_LIVE_ACTIVE_SKILL_ACTIVATION_PROBABILITY_UP_PERMIL_UP",
+            "value": 14,
+            "condition": {
+              "type": "type_count",
+              "type_name": "pure",
+              "min_count": 3
+            },
+            "target": {
+              "type_match": "pure",
+              "count": 2
+            }
+          },
+          "costume_skill": {
+            "condition": {
+              "type": "type_count",
+              "type_name": "pure",
+              "min_count": 2
+            },
+            "effects": [
+              {
+                "target": "all",
+                "stat": "score_support",
+                "value": 65
+              }
+            ]
+          },
+          "special_skill": {
+            "duration": 10,
+            "score_support": 70
+          }
+        },
+        {
+          "potential": 2,
+          "param_bonus_permil": 100,
+          "ref_stats_lv80": {
+            "performance": 7991,
+            "technique": 7366,
+            "sense": 10672
+          },
+          "center_skill": {
+            "interval": 23,
+            "probability": "high",
+            "activation_probability_permil": 550,
+            "duration": 8,
+            "score_up": 120,
+            "condition": null,
+            "conditional_score_up": null
+          },
+          "support_skill": {
+            "effect_type": "unknown",
+            "raw_type": "LivePassiveSkillEffectType_LIVE_PASSIVE_SKILL_EFFECT_TYPE_LIVE_ACTIVE_SKILL_ACTIVATION_PROBABILITY_UP_PERMIL_UP",
+            "value": 14,
+            "condition": {
+              "type": "type_count",
+              "type_name": "pure",
+              "min_count": 3
+            },
+            "target": {
+              "type_match": "pure",
+              "count": 2
+            }
+          },
+          "costume_skill": {
+            "condition": {
+              "type": "type_count",
+              "type_name": "pure",
+              "min_count": 2
+            },
+            "effects": [
+              {
+                "target": "all",
+                "stat": "score_support",
+                "value": 65
+              }
+            ]
+          },
+          "special_skill": {
+            "duration": 10,
+            "score_support": 70
+          }
+        },
+        {
+          "potential": 3,
+          "param_bonus_permil": 100,
+          "ref_stats_lv80": {
+            "performance": 7991,
+            "technique": 7366,
+            "sense": 10672
+          },
+          "center_skill": {
+            "interval": 23,
+            "probability": "high",
+            "activation_probability_permil": 550,
+            "duration": 8,
+            "score_up": 120,
+            "condition": null,
+            "conditional_score_up": null
+          },
+          "support_skill": {
+            "effect_type": "unknown",
+            "raw_type": "LivePassiveSkillEffectType_LIVE_PASSIVE_SKILL_EFFECT_TYPE_LIVE_ACTIVE_SKILL_ACTIVATION_PROBABILITY_UP_PERMIL_UP",
+            "value": 14,
+            "condition": {
+              "type": "type_count",
+              "type_name": "pure",
+              "min_count": 3
+            },
+            "target": {
+              "type_match": "pure",
+              "count": 2
+            }
+          },
+          "costume_skill": {
+            "condition": {
+              "type": "type_count",
+              "type_name": "pure",
+              "min_count": 2
+            },
+            "effects": [
+              {
+                "target": "all",
+                "stat": "score_support",
+                "value": 65
+              }
+            ]
+          },
+          "special_skill": {
+            "duration": 10,
+            "score_support": 85
+          }
+        },
+        {
+          "potential": 4,
+          "param_bonus_permil": 100,
+          "ref_stats_lv80": {
+            "performance": 7991,
+            "technique": 7366,
+            "sense": 10672
+          },
+          "center_skill": {
+            "interval": 23,
+            "probability": "high",
+            "activation_probability_permil": 550,
+            "duration": 8,
+            "score_up": 120,
+            "condition": null,
+            "conditional_score_up": null
+          },
+          "support_skill": {
+            "effect_type": "unknown",
+            "raw_type": "LivePassiveSkillEffectType_LIVE_PASSIVE_SKILL_EFFECT_TYPE_LIVE_ACTIVE_SKILL_ACTIVATION_PROBABILITY_UP_PERMIL_UP",
+            "value": 19,
+            "condition": {
+              "type": "type_count",
+              "type_name": "pure",
+              "min_count": 3
+            },
+            "target": {
+              "type_match": "pure",
+              "count": 2
+            }
+          },
+          "costume_skill": {
+            "condition": {
+              "type": "type_count",
+              "type_name": "pure",
+              "min_count": 2
+            },
+            "effects": [
+              {
+                "target": "all",
+                "stat": "score_support",
+                "value": 65
+              }
+            ]
+          },
+          "special_skill": {
+            "duration": 10,
+            "score_support": 85
           }
         }
       ],
