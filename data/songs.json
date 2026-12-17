@@ -1075,6 +1075,12 @@
       "score_coefficient_permil": 6
     },
     {
+      "id": "m0553",
+      "name": "ハートにピース",
+      "playing_seconds": 124,
+      "score_coefficient_permil": 5
+    },
+    {
       "id": "m0168",
       "name": "ヒャダインのじょーじょーゆーじょー",
       "playing_seconds": 133,
