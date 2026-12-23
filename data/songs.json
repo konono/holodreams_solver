@@ -643,6 +643,12 @@
       "score_coefficient_permil": 6
     },
     {
+      "id": "m0727",
+      "name": "VOICE",
+      "playing_seconds": 126,
+      "score_coefficient_permil": 5
+    },
+    {
       "id": "m0044",
       "name": "WAO!!(2025 ver.)",
       "playing_seconds": 159,
