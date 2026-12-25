@@ -133,6 +133,12 @@
       "score_coefficient_permil": 6
     },
     {
+      "id": "m0380",
+      "name": "Dancing Reed",
+      "playing_seconds": 134,
+      "score_coefficient_permil": 5
+    },
+    {
       "id": "m0058",
       "name": "Daydream",
       "playing_seconds": 97,
@@ -1105,6 +1111,12 @@
       "score_coefficient_permil": 4
     },
     {
+      "id": "m0381",
+      "name": "フェリシア",
+      "playing_seconds": 125,
+      "score_coefficient_permil": 5
+    },
+    {
       "id": "m0104",
       "name": "フクロウさん",
       "playing_seconds": 126,
@@ -1507,6 +1519,12 @@
       "score_coefficient_permil": 5
     },
     {
+      "id": "m0379",
+      "name": "花言葉",
+      "playing_seconds": 134,
+      "score_coefficient_permil": 5
+    },
+    {
       "id": "m0201",
       "name": "選んでくれてありがとう。",
       "playing_seconds": 110,
@@ -1541,6 +1559,12 @@
       "name": "鬼ノ宴",
       "playing_seconds": 132,
       "score_coefficient_permil": 6
+    },
+    {
+      "id": "m0382",
+      "name": "魔法少女まじかる☆ござる",
+      "playing_seconds": 105,
+      "score_coefficient_permil": 5
     }
   ],
   "combo_table": [
