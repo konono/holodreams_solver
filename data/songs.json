@@ -217,6 +217,12 @@
       "score_coefficient_permil": 6
     },
     {
+      "id": "m0556",
+      "name": "Genesis",
+      "playing_seconds": 112,
+      "score_coefficient_permil": 5
+    },
+    {
       "id": "m0351",
       "name": "Glitch Through",
       "playing_seconds": 124,
@@ -370,6 +376,12 @@
       "id": "m0182",
       "name": "Los! Los! Los!",
       "playing_seconds": 134,
+      "score_coefficient_permil": 5
+    },
+    {
+      "id": "m0738",
+      "name": "Lucky Loud",
+      "playing_seconds": 157,
       "score_coefficient_permil": 5
     },
     {
@@ -724,6 +736,12 @@
       "id": "m0076",
       "name": "flower rhapsody",
       "playing_seconds": 117,
+      "score_coefficient_permil": 5
+    },
+    {
+      "id": "m0555",
+      "name": "id:entity voices",
+      "playing_seconds": 128,
       "score_coefficient_permil": 5
     },
     {
